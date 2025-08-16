@@ -29,8 +29,8 @@ It was built with a **desktop-first** approach, ensuring a modern, responsive, a
 
 1. **Clone the repository**
 ```bash
-   git clone https://github.com/username/landing-page.git
-   cd landing-page
+   git clone https://github.com/allanmsantana/landing-page-1.git
+   cd landing-page-1
 ```
 
 2. **Install Sass globally (if not installed)**
